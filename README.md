@@ -18,7 +18,7 @@ It displays a list of todos and is part of my learning process for understanding
 
 ## ▶️ Running the App
 
-Start the development server:
+To start the development server:
 npm run dev
 
 Then open your browser and go to:
@@ -29,3 +29,4 @@ http://localhost:5173
 * React
 * Vite
 * JavaScript
+
